@@ -74,6 +74,8 @@
   footer { margin-top: 32px; text-align: center; color: var(--cinza); font-size: 13px; }
   footer p { margin: 6px 0; }
   .aviso { background: var(--grafite); border-radius: 14px; padding: 14px 16px; color: var(--branco); font-size: 14px; text-align: left; }
+  .produtos:has(> .produto:only-child) { grid-template-columns: minmax(0, 1fr); }
+  .produtos:has(> .produto:only-child) .foto { aspect-ratio: 16 / 9; }
   @media (max-width: 360px) { .produtos { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -96,7 +98,7 @@
 
   <div class="busca">
     <label for="q">Procurando um produto de algum vídeo?</label>
-    <input id="q" type="search" placeholder="Ex.: Redmi, fone, Soundcore…" autocomplete="off">
+    <input id="q" type="search" placeholder="Ex.: Galaxy, fone, Samsung…" autocomplete="off">
   </div>
 
   <main id="lista"></main>
@@ -120,24 +122,16 @@
 */
 const VIDEOS = [
   {
-    titulo: "Redmi Buds 6 Play vs Soundcore P20i: qual comprar?",
+    titulo: "Galaxy Buds Core vale a pena? Review",
     data: "dezembro de 2026",
     video: "", // link do vídeo no YouTube/TikTok (opcional)
     produtos: [
       {
-        nome: "Redmi Buds 6 Play",
-        foto: "img/redmi-buds-6-play.webp",
-        selo: "MAIS BARATO",
+        nome: "Samsung Galaxy Buds Core",
+        foto: "img/galaxy-buds-core.webp",
+        selo: "VEREDITO: COMPRA",
         lojas: [
-          { nome: "Ver no Mercado Livre", link: "https://meli.la/23JrABr" }
-        ]
-      },
-      {
-        nome: "Soundcore P20i",
-        foto: "img/soundcore-p20i.webp",
-        selo: "TREINO E GRAVE",
-        lojas: [
-          { nome: "Ver no Mercado Livre", link: "https://meli.la/2FmamAC" }
+          { nome: "Ver no Mercado Livre", link: "https://meli.la/2k5WY4p" }
         ]
       }
     ]
