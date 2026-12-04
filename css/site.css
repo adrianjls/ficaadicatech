@@ -1,0 +1,66 @@
+:root {
+  --noite: #0B1020; --grafite: #1A2236; --linha: #2A3450;
+  --amarelo: #FFD400; --branco: #FFFFFF; --cinza: #9AA3B8; --painel: #F4F6FA;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--noite); color: var(--branco);
+  font-family: Inter, system-ui, sans-serif; line-height: 1.5;
+}
+a { color: var(--amarelo); }
+.wrap { max-width: 520px; margin: 0 auto; padding: 32px 18px 48px; }
+
+/* Cabeçalho */
+header { text-align: center; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo svg { width: 44px; height: 44px; }
+.logo b { font-family: 'Space Grotesk', sans-serif; font-size: 30px; color: var(--branco); letter-spacing: -0.5px; }
+.tag { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 2px;
+  background: var(--amarelo); color: var(--noite); padding: 3px 7px; border-radius: 5px; }
+.slogan { margin: 8px 0 20px; color: var(--cinza); font-size: 16px; }
+.redes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.redes a {
+  min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 999px;
+  background: var(--grafite); color: var(--branco); text-decoration: none; font-weight: 600; font-size: 15px;
+  border: 1px solid var(--linha);
+}
+.redes a:hover, .redes a:focus-visible { border-color: var(--amarelo); }
+
+/* Busca */
+.busca { margin: 28px 0 8px; }
+.busca label { display: block; font-size: 13px; color: var(--cinza); margin-bottom: 6px; }
+.busca input {
+  width: 100%; min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1px solid var(--linha);
+  background: var(--grafite); color: var(--branco); font: inherit; font-size: 16px;
+}
+.busca input:focus { outline: 2px solid var(--amarelo); outline-offset: 1px; }
+
+/* Vídeos */
+.rotulo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2px; color: var(--amarelo); margin: 28px 0 10px; }
+.video { background: var(--grafite); border-radius: 22px; padding: 18px; margin-bottom: 18px; }
+.video h2 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.3px; }
+.video .data { color: var(--cinza); font-size: 13px; margin: 0 0 14px; }
+.video .assistir { display: inline-block; font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+.produtos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.produto { display: flex; flex-direction: column; gap: 8px; }
+.foto { background: var(--painel); border-radius: 16px; aspect-ratio: 1 / 1; position: relative; overflow: hidden; }
+.foto img { position: absolute; left: 12%; top: 20%; width: 76%; height: 72%; object-fit: contain; }
+.selo { position: absolute; top: 8px; left: 8px; right: 8px; text-align: center; font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700; font-size: 11px; letter-spacing: 0.5px; background: var(--amarelo); color: var(--noite); padding: 4px 6px; border-radius: 6px; }
+.produto h3 { font-size: 15px; margin: 0; line-height: 1.3; }
+.lojas { display: flex; flex-direction: column; gap: 6px; }
+.btn {
+  min-height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px;
+  background: var(--amarelo); color: var(--noite); text-decoration: none; font-weight: 700; font-size: 14px; text-align: center; padding: 6px 8px;
+}
+.btn.secundario { background: transparent; color: var(--branco); border: 1px solid var(--linha); }
+.btn:hover, .btn:focus-visible { filter: brightness(1.08); }
+.btn.breve { background: transparent; color: var(--cinza); border: 1px dashed var(--linha); pointer-events: none; font-weight: 500; }
+.vazio { color: var(--cinza); text-align: center; padding: 20px 0; }
+
+footer { margin-top: 32px; text-align: center; color: var(--cinza); font-size: 13px; }
+footer p { margin: 6px 0; }
+.aviso { background: var(--grafite); border-radius: 14px; padding: 14px 16px; color: var(--branco); font-size: 14px; text-align: left; }
+.produtos:has(> .produto:only-child) { grid-template-columns: minmax(0, 1fr); }
+.produtos:has(> .produto:only-child) .foto { aspect-ratio: 16 / 9; }
+@media (max-width: 360px) { .produtos { grid-template-columns: 1fr; } }
