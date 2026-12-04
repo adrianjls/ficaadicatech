@@ -11,6 +11,22 @@ O primeiro da lista aparece como "Último vídeo".
 */
 const VIDEOS = [
   {
+    titulo: "Galaxy A17 vale a pena? Review",
+    data: "dezembro de 2026",
+    video: "",
+    produtos: [
+      {
+        nome: "Samsung Galaxy A17 5G (128GB ou 256GB)",
+        foto: "img/galaxy-a17.webp",
+        selo: "VEREDITO: COMPRA",
+        lojas: [
+          { nome: "128GB · 4GB RAM no Mercado Livre", link: "https://meli.la/2sys2jk" },
+          { nome: "256GB · 8GB RAM no Mercado Livre", link: "https://meli.la/23px1fe" }
+        ]
+      }
+    ]
+  },
+  {
     titulo: "Headphone Dapon H02D vale a pena? Review",
     data: "dezembro de 2026",
     video: "",
