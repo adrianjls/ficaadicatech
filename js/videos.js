@@ -1,15 +1,30 @@
 /*
-============================================================
-COMO ADICIONAR UM VÍDEO NOVO
-Copie um bloco { ... } inteiro e cole NO TOPO da lista VIDEOS.
-O primeiro da lista aparece como "Último vídeo".
-- link vazio ("") vira o botão "link em breve".
-- só links que começam com https:// viram botão (segurança).
-- foto: caminho de uma imagem da pasta img/ (ex.: "img/produto.webp").
-- selo é opcional (texto pequeno amarelo em cima da foto).
-============================================================
+  ============================================================
+  COMO ADICIONAR UM VÍDEO NOVO
+  Copie um bloco { ... } inteiro e cole NO TOPO da lista VIDEOS.
+  O primeiro da lista aparece como "Último vídeo".
+  - link vazio ("") vira o botão "link em breve".
+  - só links que começam com https:// viram botão (segurança).
+  - foto: caminho de uma imagem da pasta img/ (ex.: "img/produto.webp").
+  - selo é opcional (texto pequeno amarelo em cima da foto).
+  ============================================================
 */
 const VIDEOS = [
+  {
+    titulo: "Projetor HY300 vale a pena? Review",
+    data: "dezembro de 2026",
+    video: "https://youtube.com/shorts/s8tPZPLfVLY",
+    produtos: [
+      {
+        nome: "Projetor portátil HY300 (Android, Wi-Fi, Bluetooth, gira 180°)",
+        foto: "img/projetor-hy300.webp",
+        selo: "VEREDITO: COMPRA",
+        lojas: [
+          { nome: "Ver no Mercado Livre", link: "https://meli.la/1CwR2SF" }
+        ]
+      }
+    ]
+  },
   {
     titulo: "Galaxy A17 vale a pena? Review",
     data: "dezembro de 2026",
