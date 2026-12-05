@@ -28,7 +28,7 @@ const VIDEOS = [
   {
     titulo: "Galaxy A17 vale a pena? Review",
     data: "dezembro de 2026",
-    video: "",
+    video: "https://youtube.com/shorts/uAvvlgpULIk",
     produtos: [
       {
         nome: "Samsung Galaxy A17 5G (128GB ou 256GB)",
@@ -44,7 +44,7 @@ const VIDEOS = [
   {
     titulo: "Headphone Dapon H02D vale a pena? Review",
     data: "dezembro de 2026",
-    video: "",
+    video: "https://youtube.com/shorts/QFcd2FFl2H4",
     produtos: [
       {
         nome: "Headphone Dapon H02D (Bluetooth + cabo P2)",
@@ -59,7 +59,7 @@ const VIDEOS = [
   {
     titulo: "Starlink Mini X vale a pena? Review",
     data: "dezembro de 2026",
-    video: "",
+    video: "https://youtube.com/shorts/b6nVO-sVog0",
     produtos: [
       {
         nome: "Starlink Mini X (antena + roteador Wi-Fi 6)",
@@ -74,7 +74,7 @@ const VIDEOS = [
   {
     titulo: "Galaxy Buds Core vale a pena? Review",
     data: "dezembro de 2026",
-    video: "", // link do vídeo no YouTube/TikTok (opcional)
+    video: "https://youtube.com/shorts/LHLM1kxxhOM", // link do vídeo no YouTube/TikTok (opcional)
     produtos: [
       {
         nome: "Samsung Galaxy Buds Core",
