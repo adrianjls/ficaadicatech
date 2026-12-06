@@ -11,6 +11,21 @@
 */
 const VIDEOS = [
   {
+    titulo: "Redmi Watch 5 Active vale a pena? Review",
+    data: "dezembro de 2026",
+    video: "https://youtube.com/shorts/vLrWN-TOh2I",
+    produtos: [
+      {
+        nome: "Smartwatch Xiaomi Redmi Watch 5 Active (tela 2\", ligação no pulso)",
+        foto: "img/redmi-watch-5-active.webp",
+        selo: "VEREDITO: COMPRA",
+        lojas: [
+          { nome: "Ver no Mercado Livre", link: "https://meli.la/25GpF1W" }
+        ]
+      }
+    ]
+  },
+  {
     titulo: "Projetor HY300 vale a pena? Review",
     data: "dezembro de 2026",
     video: "https://youtube.com/shorts/s8tPZPLfVLY",
